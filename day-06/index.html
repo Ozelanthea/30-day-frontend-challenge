@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Macaulay Amarachi Blossom</title>
+  </head>
+  <body>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Student Details</legend>
+
+        <p>
+          <label for="full-name">Full Name:</label>
+          <input
+            type="text"
+            name="full-name"
+            id="full-name"
+            required
+            placeholder="Jane Doe"
+          />
+        </p>
+
+        <p>
+          <label for="email">Email:</label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            required
+            placeholder="jane@example.com"
+          />
+        </p>
+
+        <p>
+          <label for="password">Password:</label>
+          <input
+            type="password"
+            name="password"
+            id="password"
+            placeholder="••••••••"
+          />
+        </p>
+
+        <p>
+          <label for="DOB">Date of Birth:</label>
+          <input type="date" name="DOB" id="DOB" />
+        </p>
+
+        <p>Gender:</p>
+        <input type="radio" name="gender" id="male" />
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="female" />
+        <label for="female">Female</label>
+
+        <p>
+          <label for="course">Course:</label>
+          <select name="course" id="course">
+            <option value="">-- Select --</option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JavaScript</option>
+          </select>
+        </p>
+
+        <p for="interests">Interests:</p>
+
+        <input type="checkbox" name="interests" id="web-design" />
+        <label for="web-design">Web design</label>
+
+        <p>
+          <input type="checkbox" name="interests" id="game-dev" />
+          <label for="game-dev">Game development</label>
+        </p>
+
+        <p>
+          <input type="checkbox" name="interests" id="mobile-apps" />
+          <label for="mobile-apps">Mobile apps</label>
+        </p>
+
+        <p>
+          <input type="checkbox" name="interests" id="ui-ux" />
+          <label for="ui-ux">UI/UX design</label>
+        </p>
+
+        <p>
+          <label for="message">Message:</label>
+          <br />
+          <textarea
+            name="message"
+            id="message"
+            rows="5"
+            placeholder="Enter your text here..."
+          ></textarea>
+        </p>
+      </fieldset>
+      <br />
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+  </body>
+</html>
